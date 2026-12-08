@@ -1,0 +1,26 @@
+[
+    {
+        "codigo": "SOL-01",
+        "capacidad_max_kwh": 150.0,
+        "salud": 65.0,
+        "encendido": true,
+        "angulo_inclinacion": 30.0,
+        "clave": 1
+    },
+    {
+        "codigo": "EOL-01",
+        "capacidad_max_kwh": 180.0,
+        "salud": 75.0,
+        "encendido": true,
+        "longitud_aspas": 8.0,
+        "clave": 2
+    },
+    {
+        "codigo": "HID-01",
+        "capacidad_max_kwh": 200.0,
+        "salud": 46.0,
+        "encendido": true,
+        "caudal_nominal": 12.5,
+        "clave": 3
+    }
+]
